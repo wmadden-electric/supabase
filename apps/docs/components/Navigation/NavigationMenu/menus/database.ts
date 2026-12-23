@@ -34,6 +34,10 @@ export const database: NavMenuConstant = {
           items: [
             { name: 'Connecting with Prisma', url: '/guides/database/prisma' },
             {
+              name: 'Supabase Auth with Prisma',
+              url: '/guides/database/prisma/prisma-supabase-auth',
+            },
+            {
               name: 'Prisma connection errors',
               url: '/guides/database/prisma/prisma-troubleshooting',
             },

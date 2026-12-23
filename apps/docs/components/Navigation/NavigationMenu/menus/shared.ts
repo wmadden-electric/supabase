@@ -159,6 +159,10 @@ export const ormQuickstarts: NavMenuSection = {
       items: [
         { name: 'Connecting with Prisma', url: '/guides/database/prisma' as `/${string}` },
         {
+          name: 'Supabase Auth with Prisma',
+          url: '/guides/database/prisma/prisma-supabase-auth' as `/${string}`,
+        },
+        {
           name: 'Prisma connection errors',
           url: '/guides/database/prisma/prisma-troubleshooting' as `/${string}`,
         },
